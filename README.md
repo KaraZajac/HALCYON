@@ -70,6 +70,10 @@ local builds sign identically, so updates install in place.
 - Kotlin 2.0.21 · AGP 8.7.3 · Compose · `compileSdk` 35 · `minSdk` 26
 - Package `org.soulstone.halcyon`
 
+## Community
+
+Questions and ideas are welcome in this project's thread in [The Abyss](https://discord.gg/TGh8Ww2acj), my Discord server for cybersecurity, geopolitics, elections and privacy.
+
 ## License
 
 TBD.
